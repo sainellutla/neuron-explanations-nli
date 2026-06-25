@@ -1,0 +1,15 @@
+Compositional Explanations — LSTM Bowman model, SNLI dev set
+Settings: MAX_FORMULA_LENGTH=3, BEAM_SIZE=5, PARALLEL=0, CUDA=False
+Units chosen: spread across the 76 active neurons (>= 500 positive activations out of 1024 total)
+Runtime: 17 minutes 48 seconds on CPU (Intel i7 13th Gen, no GPU)
+
+- unit_473: ((NOT hyp:tok:sleeping) AND (hyp:tag:nns OR pre:tag:nn)) (IoU: 0.583)
+- unit_280: (((NOT hyp:tok:for) AND pre:tag:nn) AND (NOT hyp:tag:vb)) (IoU: 0.415)
+- unit_744: (((NOT oth:overlap:overlap25) AND pre:tag:nn) OR hyp:tok:sleeping) (IoU: 0.327)
+- unit_1021: (((NOT hyp:tok:sitting) AND hyp:tag:nn) AND (NOT hyp:tag:ex)) (IoU: 0.326)
+- unit_620: (((NOT oth:overlap:overlap50) AND hyp:tag:nn) AND (NOT hyp:tok:to)) (IoU: 0.226)
+- unit_284: (((NOT hyp:tag:jj) AND oth:overlap:overlap25) AND (NOT hyp:tok:to)) (IoU: 0.172)
+- unit_977: (((NOT oth:overlap:overlap50) AND hyp:tag:in) OR hyp:tok:eating) (IoU: 0.165)
+- unit_577: (((NOT pre:tok:with) AND hyp:tag:jj) OR hyp:tok:eating) (IoU: 0.118)
+- unit_99: (((NOT hyp:tag:vbp) AND oth:overlap:overlap75) AND (NOT hyp:tok:with)) (IoU: 0.111)
+- unit_502: (((NOT pre:tok:and) AND hyp:tag:in) AND (NOT oth:overlap:overlap50)) (IoU: 0.092)

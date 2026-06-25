@@ -315,7 +315,9 @@ def compute_best_sentence_iou(args):
     feats = GLOBALS["feats"]
     dataset = GLOBALS["dataset"]
 
+    print(f"[unit {unit}] positive activations: {int(acts.sum())} (MIN_ACTS={settings.MIN_ACTS})")
     if acts.sum() < settings.MIN_ACTS:
+        print(f"[unit {unit}] SKIPPED (below threshold) — returning null formula")
         null_f = (FM.Leaf(0), 0)
         return {"unit": unit, "best": null_f, "best_noncomp": null_f}
 

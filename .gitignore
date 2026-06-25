@@ -127,3 +127,10 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Project-specific exclusions
+nli/models/
+nli/exp/
+nli/venv/
+nli/run_log*.txt
+nli/diag_log.txt
