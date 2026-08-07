@@ -1,0 +1,151 @@
+idx,premise,hypothesis,gt,lstm_pred,lstm_correct
+9,"Two young boys of opposing teams play football , while wearing full protection uniforms and helmets .",boys play football,entailment,entailment,True
+53,A man in a black shirt is playing golf outside .,The man wearing the black shirt plays a game of golf .,entailment,entailment,True
+107,A lady sitting on a bench that is against a building and under a poster of a man in a uniform waving .,Nobody is sitting,contradiction,contradiction,True
+189,Girl plays with colorful letters on the floor .,The girl is playing a video game in the bath .,contradiction,contradiction,True
+416,A person in a blue plaid shirt is writing on a chalkboard .,The person is writing on the chalk board .,entailment,contradiction,False
+443,Dog herding cows,Cats are sleeping inside the room .,contradiction,contradiction,True
+498,Five people are sitting on horses at a rodeo .,A group of people are sitting on horses .,entailment,entailment,True
+530,One woman with a dark coat on walking by herself in a city .,The woman is standing in a building .,contradiction,contradiction,True
+535,Two people embrace on the end of a dock .,Two people are near the water .,entailment,entailment,True
+724,"A young woman seated at a table on what appears to be a backyard deck holds a toddler , giving him a toy or bottle of some sort , while smiling into the camera .",She is the boy 's aunt .,neutral,neutral,True
+767,A woman is riding a blue bicycle in a park .,A woman cycling around in the park,entailment,entailment,True
+788,A woman wearing a white baseball cap purple coat holding a poster .,"A woman is holding a poster , rooting for her favorite team .",neutral,neutral,True
+934,Two older men standing in front of a store of sorts .,two older men prepare to enter a store,neutral,entailment,False
+1062,"A guy singing on stage with a cool black shirt , while turning his microphone to the audience so they can sing along .",A guy is singing on stage along with the audience .,entailment,entailment,True
+1108,Two girls are on a street sidewalk and one is sitting .,the street is empty,contradiction,contradiction,True
+1165,A child in shorts throws a snowball at a mountain .,The kid is sleeping,contradiction,contradiction,True
+1195,A boy is posing next to his scooter .,A boy just got a scooter for his birthday !,neutral,neutral,True
+1319,A welder is working outside by some concrete ruble,The worker is fixing the concrete structure by welding it back together after the accident,neutral,neutral,True
+1335,A boy wearing red crocs climbing a tree .,A boy is milking a cow in the barn .,contradiction,contradiction,True
+1456,A band is playing on a stage while a lady sings .,The band 's lead singer performs .,neutral,neutral,True
+1521,Man walking in front of Queen and Portland Lofts and Condominiums .,A man is lying down in the park .,contradiction,contradiction,True
+1551,"Three sisters , barefoot in pink dresses and who range in age from preschool to teenager are pictured on a beach as they look out at the Ocean .","Three sisters , barefoot in pink dresses and who range in age from preschool to 90",contradiction,entailment,False
+1568,Four females wearing helments are riding on an ATV .,Four women are driving an all terrain vehicle .,entailment,entailment,True
+1617,A woman in a blue jacket is drinking tea from a cup .,A woman wearing a blue jacket and black pants is drinking tea .,neutral,neutral,True
+1687,Reflections of people walking in a big city .,A group of workers walk to their downtown jobs .,neutral,neutral,True
+1707,A woman wearing a pink dress with gold around the midsection is standing in between two rows of people at a banquet .,A woman holding a plate is waiting in line for the food table .,neutral,contradiction,False
+1712,A man smiles while he holds a newborn in a church pew .,A woman sitting at church and holding a baby .,contradiction,contradiction,True
+1778,A young man in jogging slacks is checking information on his mobile devise while listening to something on a crowded commuter rail car .,The young man is looking at his mobile device .,entailment,entailment,True
+1831,A dog with big ears holds a ball in his mouth .,The dog has small ears .,contradiction,contradiction,True
+1860,"A man in a pink shirt is stealing an old couples bike , the possibility he is a loan shark collecting his dues are high .",A couple is giving a man a bike as a gift .,contradiction,entailment,False
+1863,"A girl in a green knit cap stands ready to push a sled , with a little boy behind her .","A person in a green knit cap stands ready to push a sled , with a little boy behind her .",entailment,entailment,True
+1912,Three ladies wearing dresses are bent down in a muddy creek gathering green plants .,Three females are on an airplane .,contradiction,contradiction,True
+2081,A football player in a blue and yellow uniform is tackling another player in a white and gold uniform .,The football game is the first of the season .,neutral,neutral,True
+2304,"A woman wearing a scarf , hat , and coat , holding a shopping bag is looking at her phone while standing in front of a store .",The woman is texting her boyfriend .,neutral,neutral,True
+2324,A woman in a green shirt and jeans throws a spear toward a target in the background painted with a carrot across a parking lot,A woman participating in a spear throwing contest .,neutral,neutral,True
+2325,A woman in a green shirt and jeans throws a spear toward a target in the background painted with a carrot across a parking lot,A woman shooting a bow at a painted pumpkin target .,contradiction,contradiction,True
+2378,A Korean gentlemen kicks up his leg .,A person stands on two feet .,contradiction,entailment,False
+2543,A dog carrying a stick in its mouth runs through a snow - covered field .,A animal carried a stick through a snow covered field .,entailment,entailment,True
+2586,A man with glasses in a brown shirt talking while a man with glasses in a gray shirt listens .,Two men in a canoe are about to tip it over .,contradiction,contradiction,True
+2630,Two businessmen going to work .,Two men go to work .,entailment,neutral,False
+2654,A guy on a waterskiing board is doing a stunt .,The guy is a pro waterskiier .,neutral,neutral,True
+2661,There are two shadowy men standing along side a stream that runs through a paved courtyard in front of some stairs .,Two men were waiting for someone to arrive .,neutral,neutral,True
+2686,"Two orthodox Jews , one male , one female , are shown in traditional dress in a sidewalk scene .",Two jews celebrate the jewish holiday indoors .,contradiction,contradiction,True
+2704,"Woman driving in a red convertible with another girl in the passenger seat and a guy in a suit in the backseat , driving past a group of people .",There are three people driving in a convertible past other people .,entailment,entailment,True
+2718,A man wearing glasses is vacuuming an architects model .,There is a man watching someone vacuumming,contradiction,contradiction,True
+2849,A man wearing a brown shirt and green pans is pulling a rickshaw down a street,A man was pulling a rickshaw behind him .,entailment,neutral,False
+2979,Two men performing in a music group .,Two men are rapping .,neutral,contradiction,False
+3205,A football team getting ready for the coin toss in a half empty stadium .,The stadium was packed with people .,contradiction,entailment,False
+3312,"In a Little League baseball game , the batter watches as the ball he has just hit flies off toward right field , with the catcher looking on .",The batter watches the ball fly towards right field,entailment,entailment,True
+3313,Women standing at a podium with a crowd and building in the background .,woman stands at podium,entailment,entailment,True
+3489,A guy in a robe sitting on the edge of a hot tub smiling .,The man likes the hot tub .,neutral,neutral,True
+3513,A woman in orange performs with puppets while a little boy in a monkey costume walks by .,The boy and the woman are stargazing through a telescope .,contradiction,contradiction,True
+3541,A group of people walk down a pedestrian only street in Asia near large green trees and older brown buildings .,A group of people walks past some trees and brown buildings .,entailment,contradiction,False
+3587,A woman in a blue coat walks in front of a sign with green men walking under the two words : berlin and kathmandu,A woman is walking away from a building .,neutral,entailment,False
+3642,Two men and three women are sitting at a rectangular wooden table drinking beer from glasses of various shapes .,A small group of people having drinks .,entailment,entailment,True
+3653,Children playing on a playground .,Children are at recess during school .,neutral,neutral,True
+3658,A woman cutting fabric flowers in a market .,A woman watches tv while waiting for customers .,contradiction,contradiction,True
+3672,An elder bearded man having a rest in a dilapidated building .,The old man is dozing in the ancient ruin .,contradiction,contradiction,True
+3718,Two backpackers look at scenic mountains .,Two guys are backpacking on Mars .,contradiction,contradiction,True
+3795,A girl and two boys are playing in water .,The children are wet .,entailment,entailment,True
+3814,Two women and a younger girl laugh and converse in front of a green tent and blue microphone .,Two women and a younger girl do n't laugh,contradiction,contradiction,True
+3874,There is a teen boy and a younger boy with the same shirts on in a room full of people .,People are in a room .,entailment,entailment,True
+3877,Skiiers are walking through the snow near the mountains .,There are people in the snow .,entailment,entailment,True
+4076,Three dogs racing on racetrack,Three dogs chase after a rabbit on the racetrack .,neutral,neutral,True
+4078,A sitting man is spraying a squirt bottle at a pedestrian while holding an umbrella over his head .,A man reads the paper .,contradiction,contradiction,True
+4106,A band playing with fans watching .,Fans watch a hard rock band play,neutral,neutral,True
+4186,Toddler walking along path .,toddler is asleep,contradiction,contradiction,True
+4378,A model is standing next too a blue jeep .,The jeep is blue .,entailment,neutral,False
+4389,A man in a white t - shirt and blue shorts is rock climbing up a sheer face,A man is climbing Mt Everest .,neutral,neutral,True
+4407,"Three children , two boys and one girl , are standing behind bars with their mouths open like they are screaming .",The bars are made of jelly beans,contradiction,contradiction,True
+4413,Sidewalk flower cart vendor .,Tulip vendor by the curb .,neutral,neutral,True
+4449,An old woman is haggling over goods at the local market .,woman sitting in a cafe,contradiction,contradiction,True
+4452,"A frightened boy is carrying a hammer , ready to defend himself .",The boy is swimming in the ocean .,contradiction,contradiction,True
+4465,A man in a blue shirt and blue jeans rides a dark brown horse with white feet at the rodeo .,a man rides a bike,contradiction,contradiction,True
+4502,A guy pointing at a giant Blackberry .,A man pointing to a display he just put up .,neutral,neutral,True
+4588,A man in a white shirt riding a bike down the pavement .,A man is in a white shirt .,entailment,entailment,True
+4636,"One woman walking across the street , another on sidewalk .",Women separate after lunch .,neutral,neutral,True
+4638,"One woman walking across the street , another on sidewalk .",Men are napping .,contradiction,contradiction,True
+4641,A family sits on a bench near a beach .,A family is eating lunch while eating on a bench .,neutral,contradiction,False
+4828,a boy and girl hold hands walking down a railroad track,The boy and girl are outside .,entailment,entailment,True
+4890,"A short - haired man in a pink striped shirt is turned away from the camera while holding a tray carrying a number of glasses , while a frizzy - haired woman looks on .",A person with hair,entailment,entailment,True
+4895,An old woman drinking water in a yellow room,A n old woman is waitng for someone in a yellow room .,neutral,neutral,True
+4976,"Several people , including a boy in a striped shirt walk on a concrete path away from a body of water .",People are walking outside .,entailment,entailment,True
+5243,A woman in a brown shirt and a man in a hat cross the street .,A man and woman are walking down the hallway of their house .,contradiction,contradiction,True
+5257,Two men look down at another man standing on an unfinished walkway .,Two women look down at a finished walkway .,contradiction,contradiction,True
+5401,These children are romping around on the leaf covered ground .,There are children outdoors .,entailment,entailment,True
+5404,A person in a gray shirt doles a substance into cups on a green tray while a woman in a seafoam green sweater on their left squirts a liquid into a bucket .,workers serve a meal,neutral,neutral,True
+5608,A girl is playing the keyboard with her band .,A woman is watching a concert .,contradiction,contradiction,True
+5668,A man in a leather jacket with the collar popped kisses the neck of a woman in a gray coat wearing a white scarf .,two men smooch,contradiction,contradiction,True
+5669,A man in a leather jacket with the collar popped kisses the neck of a woman in a gray coat wearing a white scarf .,a guy with a jacket kisses a woman with a scarf,entailment,entailment,True
+5731,A guitarist performs on stage .,The stage is high .,neutral,neutral,True
+5916,A man standing a busy European town square with a tall placard sign printed with biblical phrases .,A person holding religious information is in the main location of an urban center .,entailment,entailment,True
+5980,Two teen girls relax on a black futon .,Two young girls are sitting inside .,neutral,contradiction,False
+6025,A brown dog in running on grass .,A dog is playing at the park,neutral,neutral,True
+6030,Three dogs drinking water at a public spigot .,Three dogs run through the arctic .,contradiction,contradiction,True
+6077,A man who has a gray beard and gray hair laughs while wearing a purple shirt .,A man is cheerful .,entailment,entailment,True
+6165,"A child in a red jacket , waist deep in a pit on the beach .",A child on the beach,entailment,entailment,True
+6226,"A person wearing sunglasses , a visor , and a British flag is carrying 6 Heineken bottles .",the man with sunglasses and a flag has beer bottles .,entailment,neutral,False
+6302,"A football player in a blue "" Rams "" jersey runs with a football on a field , as another player in a white jersey falls in an attempt to tackle him .",The football players are on a field,entailment,entailment,True
+6317,Two men working on something in a shop .,Two boys are milking a milk cart .,contradiction,contradiction,True
+6325,Two people are walking towards a wooded building .,The building is walking toward the men .,contradiction,neutral,False
+6330,several people standing below a clock tower with two clock faces .,several people are next to a building,neutral,entailment,False
+6356,An elderly woman in a crowd pushing a wheelchair .,There is a 67 year old woman in a crowd .,neutral,neutral,True
+6410,A woman is riding a horse along a track .,A woman is riding a horse .,entailment,entailment,True
+6590,"A group of kids listening to their band instructor , and reading music off their papers .",There is a group of kids .,entailment,entailment,True
+6652,A tent advertising Surfer Magazine for the 25th annual Longboard Classic on the beach surrounded by palm trees .,The tent is advertising free flu vaccinations .,contradiction,contradiction,True
+6682,A man inspects the uniform of a figure in some East Asian country .,Someone is wearing a uniform,entailment,entailment,True
+6985,a man plays his guitar on the street .,The man is begging for money on the street .,neutral,neutral,True
+7024,Two little Asian kids are dressed warmly in colorful jackets while standing on the playground .,It is cold outside .,neutral,entailment,False
+7028,A woman in a tan dress is tending to her wares in the market .,The woman is selling pies .,neutral,contradiction,False
+7036,A gentleman in a black shirt and cap sits under a wavy wooden roof in an outdoor cafeteria setting .,A tall man in a cap,neutral,neutral,True
+7131,Several children are standing in a house looking out the window .,some kids are sitting around playing videogames,contradiction,contradiction,True
+7237,Many people have painted faces at night .,The people are wearing costumes .,neutral,entailment,False
+7477,A man is putting on a yellow necktie while another man stands to his right side watching him .,a man puts on a tie,entailment,contradiction,False
+7550,A group of people wearing skydiving outfits .,There are people dressed in outfits ready to go skydiving .,entailment,neutral,False
+7555,Several people with parachutes are overlooking a beautiful view of fields and hills .,Several people mow the grass .,contradiction,contradiction,True
+7641,Two kids standing beside a snowman .,Some children play in the snow .,entailment,contradiction,False
+7651,Woman with headscarf and girl in red costume dress walk through urban area .,The woman is out in a field .,contradiction,contradiction,True
+7698,A goalie braces himself for the ball that 's coming his way .,A baseball player swinging at a pitch .,contradiction,neutral,False
+7796,A sumo wrestler accepting an award .,A wrestler is dead .,contradiction,contradiction,True
+8140,A lady wearing a red and white polka dot swim cap is swimming in a pool .,Woman practices for a swim meet in a local pool .,neutral,neutral,True
+8221,A man sits as a man behind him washes a bus .,The boss is showing a man how to wash the bus while the worker relaxes and enjoys his duplicity .,neutral,neutral,True
+8315,The lady carrying the big bag is walking under the trees in bloom .,A lady is carrying a big bag of flowers .,neutral,entailment,False
+8337,A baby in a bathrobe waits for his shower .,A baby is having his diaper changed .,contradiction,contradiction,True
+8418,A little girl in a pink Dora shirt with a pink hat on and a pink lei around her neck is cleaning some rocks with a toothbrush in a white plastic tub .,The girl has brown hair .,neutral,contradiction,False
+8456,A group of men in fatigues eat at a fast food restaurant .,There is a group of women .,contradiction,contradiction,True
+8490,"A schoolgirl wearing a white dress , blue - striped knee socks , a blue tie , and braids , smiles in front of a line of her classmates .",A line of schoolchildren preparing to board a bus after their field trip .,neutral,contradiction,False
+8815,A woman wearing a blue hairnet and apron talks over her shoulder as she grasps a plastic pitcher .,A woman is wearing a hairnet .,entailment,entailment,True
+8835,"A woman in a dark blue , and white sweater , walks with her son , down a street .",A woman and her son walking .,entailment,entailment,True
+8897,A racing motorcycle rider has fallen off his bike and is sliding on the ground while another rider is driving behind .,The rider is swimming in the middle of the ocean .,contradiction,contradiction,True
+8932,A young girl throws sand toward the ocean .,The girl is tossing sand into the ocean,entailment,neutral,False
+8944,Three people on a beach .,The people are asleep in their bedroom .,contradiction,contradiction,True
+8977,A man and a woman stare at the skyline .,The two people are looking outside .,entailment,entailment,True
+8984,A lady dances in a polka dot dress and a head of flowers with a fan clasped in her hand while others are looking in a different direction with two men holding onto a ladder and others discussing .,A woman dances while a group of people purposely ignore her .,neutral,neutral,True
+9076,"A small group of young black men , some in traditional African dress , are assembled outdoors .",They are performing a religious ceremony .,neutral,neutral,True
+9084,A busy kitchen preparing for the afternoon rush .,They are making lunch .,neutral,contradiction,False
+9195,A man wearing a horned hat poses for a picture .,A man wearing a horned hat poses for a photograph,entailment,entailment,True
+9215,Two children feeding horses through a fence .,Children are feeding a horse getting ready to ride them .,neutral,neutral,True
+9277,"A woman lies on a bed with a red , orange , and blue striped comforter crumpled up next to her .",A woman wakes up .,neutral,neutral,True
+9347,A man in a light colored uniform is outside an Asian restaurant cleaning the display window which features exotic foods hanging on hooks .,A man has a light blue colored uniform .,neutral,neutral,True
+9349,Young man engraves Arabic writing into a stone .,Young man is engraving into a stone while his family looks on .,neutral,neutral,True
+9445,A group of people in white sports outfits are gathered together while one of them performs a dance .,A group of people are gathered to cook chicken on the grill .,contradiction,contradiction,True
+9612,The lady wearing a red coat is giving a speech .,Lady give a speech in the House of Representatives .,neutral,neutral,True
+9714,"A crowd of people are surrounding a street performance , there are buildings in the background .",A crowd of people are riding a train,contradiction,contradiction,True
+9731,A man speaking to a woman with a stroller in a room with several dinners .,the man is black,contradiction,neutral,False
+9808,"Lonely woman eats alone again , chatting with her internet boyfriend at a diner .",A woman is eating at a diner .,entailment,entailment,True
+9828,City workers in bright yellow and green safety suits haul a stack of traffic cones through the snow and past the tree trunk .,City workers are moving traffic cones through the snow .,entailment,entailment,True
+9920,Two guys sitting in a room with green and white curtain .,Two guys are playing golf .,contradiction,contradiction,True
+9928,During this vacation children enjoying their games at the park .,The park is crowded,neutral,neutral,True
+9970,People are waiting in line by a food vendor .,People sit and wait for their orders at a nice sit down restaurant .,contradiction,contradiction,True
